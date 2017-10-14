@@ -19,3 +19,6 @@ Below are a list of all upcoming ideas for new Hacksite features.
 * Public projects (this would be great for Hacksite to use)
    * Publicly exposing a project so that anyone can see the progress being made, work completed, and work upcoming
    * Should only display, should not allow editing
+* Clients
+   * Electron, iOS, and Android Apps (official supported clients)
+   * Unofficial Clients: Api should be usable by anyone to create their own client
