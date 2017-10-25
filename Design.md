@@ -22,8 +22,8 @@ Aigera uses the scale defined on [typecast](http://typecast.com/blog/a-more-mode
 
 ## Colors
 
-* The primary color for Aigera (Dark blue) is: #116B7D
-* The secondary color for Aigera (Light blue) is: #ABCBD6
+* The primary color for Aigera (Dark blue) is: `#116B7D`
+* The secondary color for Aigera (Light blue) is: `#ABCBD6`
 
 ## Layout
 
