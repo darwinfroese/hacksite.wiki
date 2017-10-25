@@ -31,7 +31,8 @@ Hacksite uses environment configuration files to configure different information
   },
   // These options configure the database
   "Database": {
-    // "bolt" will use boltDB
+    // "bolt" will use boltDB (preferred method for locally running Hacksite)
+    // which will create a database on disk (database.db)
     // "dynamodb" will use Amazons DynamoDB and will
     // require the AWS section to be configured
     "System": "bolt"
