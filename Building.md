@@ -8,6 +8,46 @@ Hacksite can be built using the supplied scripts that will make everything much 
 2. Verify that you have Yarn installed and that it's accessible from where you cloned Hacksite
 3. Verify that you have the environment variable `GOROOT` set (This is needed to generate the certificates for SSL)
 
+## Environment Configuration
+
+Hacksite uses environment configuration files to configure different information for the server. 
+
+```javascript
+{
+  // These options configure information for the server
+  "Server": {
+    // These are the certificate files for HTTPS
+    "KeyLocation": "certs/key.pem",
+    "CertLocation": "certs/cert.pem",
+    // This is the port that the HTTPS server will listen on
+    // The HTTP to HTTPS redirect always listens on :80
+    "Port": ":5000",
+    // This is the relative path to your compiled web client
+    "WebFileLocation": "./webdist"
+  },
+  // These options configure the logger
+  "Logger": {
+    "LogFileLocation": "./logs"
+  },
+  // These options configure the database
+  "Database": {
+    // "bolt" will use boltDB
+    // "dynamodb" will use Amazons DynamoDB and will
+    // require the AWS section to be configured
+    "System": "bolt"
+  },
+  // These options configure AWS access settings
+  "Aws": {
+    // These are the IAM settings needed for the user that
+    // will be used to connect to AWS
+    "AccessKey": "",
+    "SecretKey": "",
+    "Token": "",
+    "Region": ""
+  }
+}
+```
+
 ## Windows
 
 To build Hacksite on Windows you need to do the following
