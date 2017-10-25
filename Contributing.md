@@ -3,7 +3,7 @@
 A simple set of guidelines for contributing to hacksite!
 
 ### Before Contributing
-Contributing is easy! Take a look at the [list of issues](https://github.com/darwinfroese/hacksite/issues) and add a comment saying you're looking into it! Make sure you provide status updates so that if you decide not to complete the issue, someone else can pick it up so the work gets completed.
+Contributing is easy! Take a look at the current work in progress project [here](https://github.com/darwinfroese/hacksite/projects/1) and comment on the issue you would like to work on saying you're looking into it! Make sure you provide status updates so that if you decide not to complete the issue, someone else can pick it up so the work gets completed.
 
 ### Writing code
 After that, write the code trying to keep standard best practices in place (re-usability, well tested, simplicity, etc.)  and submit a pull request with your code changes. Try to keep your pull requests small, if this means it takes multiple pull requests to complete a feature, thats A-OK!
