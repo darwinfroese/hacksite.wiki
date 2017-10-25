@@ -1,3 +1,4 @@
+* [Design Guidelines](Design)
 * [Release Notes](Versions)
 * [Building Hacksite](Building)
 * [Contributing To Hacksite](Contributing)
