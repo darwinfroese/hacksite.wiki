@@ -6,7 +6,7 @@ Below are guidelines for the Design of Aigera.
 
 #### Fonts
 
-Aigera uses the [Lato](https://fonts.google.com/specimen/Lato) font family with `Serif` fonts as fallback.
+Aigera uses the [Lato](https://fonts.google.com/specimen/Lato) font family with `sans-serif` fonts as fallback.
 
 #### Font Sizes
 
